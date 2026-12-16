@@ -1,15 +1,5 @@
 [
   {
-    "event_id": "schloss-museum_2026-12-15_18-00_vortrag-wirtschaft-schuetzen-kriminalitaet-bekaempfen-so-vielseitig-ist-der-zoll_d6b4641e",
-    "title": "Vortrag: „Wirtschaft schützen, Kriminalität bekämpfen – so vielseitig ist der Zoll“",
-    "museum": "Schloss Museum",
-    "kind": "Veranstaltung",
-    "start": "2026-12-15T18:00",
-    "time_text": "18:00 bis 20:00 Uhr",
-    "price": "",
-    "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/Veranstaltungen/"
-  },
-  {
     "event_id": "schloss-museum_2026-12-20_15-00_immer-wieder-sonntags-fuehrungen-durch-die-herzoglichen-raeume_51e5810e",
     "title": "Immer wieder sonntags: Führungen durch die herzoglichen Räume",
     "museum": "Schloss Museum",
@@ -50,6 +40,16 @@
     "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/%C3%96ffentliche-F%C3%BChrungen/"
   },
   {
+    "event_id": "schloss-museum_2027-01-10_15-00_immer-wieder-sonntags-fuehrungen-durch-die-herzoglichen-raeume_4f8df756",
+    "title": "Immer wieder sonntags: Führungen durch die herzoglichen Räume",
+    "museum": "Schloss Museum",
+    "kind": "Öffentliche Führung",
+    "start": "2027-01-10T15:00",
+    "time_text": "15:00 bis 15:45 Uhr",
+    "price": "7,50 €",
+    "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/%C3%96ffentliche-F%C3%BChrungen/"
+  },
+  {
     "event_id": "schloss-museum_2027-01-17_15-00_immer-wieder-sonntags-fuehrungen-durch-die-herzoglichen-raeume_f542d6b7",
     "title": "Immer wieder sonntags: Führungen durch die herzoglichen Räume",
     "museum": "Schloss Museum",
@@ -58,6 +58,26 @@
     "time_text": "15:00 bis 15:45 Uhr",
     "price": "7,50 €",
     "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/%C3%96ffentliche-F%C3%BChrungen/"
+  },
+  {
+    "event_id": "schloss-museum_2027-01-19_18-00_vortrag-spannende-faelle-aus-dem-alltag-der-finanzkontrolle-schwarzarbeit_22287e0d",
+    "title": "Vortrag: Spannende Fälle aus dem Alltag der Finanzkontrolle Schwarzarbeit",
+    "museum": "Schloss Museum",
+    "kind": "Veranstaltung",
+    "start": "2027-01-19T18:00",
+    "time_text": "18:00 bis 18:45 Uhr",
+    "price": "",
+    "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/Veranstaltungen/"
+  },
+  {
+    "event_id": "schloss-museum_2027-01-23_14-00_veranstaltung-ermittler-auf-vier-beinen-wie-zollhunde-arbeiten_c3ebe62d",
+    "title": "Veranstaltung: „Ermittler auf vier Beinen – wie Zollhunde arbeiten“",
+    "museum": "Schloss Museum",
+    "kind": "Veranstaltung",
+    "start": "2027-01-23T14:00",
+    "time_text": "14:00 bis 15:30 Uhr",
+    "price": "",
+    "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/Veranstaltungen/"
   },
   {
     "event_id": "schloss-museum_2027-01-24_15-00_immer-wieder-sonntags-fuehrungen-durch-die-herzoglichen-raeume_ced6c591",
@@ -110,6 +130,16 @@
     "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/%C3%96ffentliche-F%C3%BChrungen/"
   },
   {
+    "event_id": "schloss-museum_2027-02-16_18-00_vortrag-vom-warenstrom-zur-kontrolle-einblicke-in-die-arbeit-von-pruefungsdienst-und-zolla_f2516d12",
+    "title": "Vortrag: „Vom Warenstrom zur Kontrolle – Einblicke in die Arbeit von Prüfungsdienst und Zollabfertigung“",
+    "museum": "Schloss Museum",
+    "kind": "Veranstaltung",
+    "start": "2027-02-16T18:00",
+    "time_text": "18:00 bis 19:00 Uhr",
+    "price": "",
+    "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/Veranstaltungen/"
+  },
+  {
     "event_id": "schloss-museum_2027-02-21_15-00_fuehrung-zu-frauen-am-wolfenbuetteler-hof_e3a7a0fd",
     "title": "Führung zu \"Frauen am Wolfenbütteler Hof\"",
     "museum": "Schloss Museum",
@@ -118,6 +148,16 @@
     "time_text": "15:00 bis 15:45 Uhr",
     "price": "7,50 €",
     "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/%C3%96ffentliche-F%C3%BChrungen/"
+  },
+  {
+    "event_id": "schloss-museum_2027-02-23_16-00_vortrag-karriere-beim-zoll-von-der-ausbildung-bis-zum-dualen-studium_2f5c886b",
+    "title": "Vortrag: „Karriere beim Zoll – von der Ausbildung bis zum dualen Studium“",
+    "museum": "Schloss Museum",
+    "kind": "Veranstaltung",
+    "start": "2027-02-23T16:00",
+    "time_text": "16:00 bis 17:00 Uhr",
+    "price": "",
+    "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/Veranstaltungen/"
   },
   {
     "event_id": "schloss-museum_2027-02-28_15-00_immer-wieder-sonntags-fuehrungen-durch-die-herzoglichen-raeume_50389f22",
