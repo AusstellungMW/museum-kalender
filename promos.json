@@ -1,12 +1,17 @@
 [
   {
-    "title": "Im Museum: Schloss Museum",
+    "title": "Schloss Museum",
     "text": "Sonderausstellung: Das Museum Wolfenbüttel zeigt die Wanderausstellung »75 Jahre Zoll«",
     "image": "bilder/1797502523789_Die_Wanderausstellung_75_Jahre_Zoll_in_der_Bundesrepublik_Deutschland_ist_im_Oberen_Foyer_zu_sehen._Foto_Stadt_Wolfenbu_ttel.jpg"
   },
   {
-    "title": "Im Museum: Bürger Museum",
+    "title": "Bürger Museum",
     "text": "Entdecken Sie die ehemalige Wolfenbütteler Synagoge bei einem virtuellen Rundgang mit der VR-Brille oder in einem eindrucksvollen Film.",
     "image": "bilder/1797515293048_Virtuelle_Zeitreise_zur_Wolfenbu_tteler_Synagoge.png"
+  },
+  {
+    "title": "Bürger Museum",
+    "text": "Entdecken Sie in unserer Ausstellung „Frauen im geteilten Deutschland“ anhand von Filmen und Texten die vielfältigen Lebensrealitäten von Frauen in Ost- und Westdeutschland.",
+    "image": "bilder/1797516675324_Museumsplakat_mit_neuem_Enddatum.png"
   }
 ]
