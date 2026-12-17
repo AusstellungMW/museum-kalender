@@ -75,7 +75,7 @@
     "museum": "Schloss Museum",
     "kind": "Veranstaltung",
     "start": "2027-01-23T14:00",
-    "time_text": "14:00 bis 15:30 Uhr",
+    "time_text": "14:00 bis 16:00 Uhr",
     "price": "",
     "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/Veranstaltungen/"
   },
@@ -135,7 +135,7 @@
     "museum": "Schloss Museum",
     "kind": "Veranstaltung",
     "start": "2027-02-16T18:00",
-    "time_text": "18:00 bis 19:00 Uhr",
+    "time_text": "18:00 bis 20:00 Uhr",
     "price": "",
     "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/Veranstaltungen/"
   },
@@ -155,7 +155,7 @@
     "museum": "Schloss Museum",
     "kind": "Veranstaltung",
     "start": "2027-02-23T16:00",
-    "time_text": "16:00 bis 17:00 Uhr",
+    "time_text": "16:00 bis 18:00 Uhr",
     "price": "",
     "source_url": "https://www.museumwolfenbuettel.de/Schloss-Museum/Veranstaltungen/"
   },
