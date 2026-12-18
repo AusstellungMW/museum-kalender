@@ -126,5 +126,23 @@
     "locked": true,
     "updated_at": "2026-10-05T09:58:49.372Z",
     "custom_price": "10 € pro Person"
+  },
+  {
+    "event_id": "schloss-museum_2027-01-10_11-00_der-tanzmeister-fuehrt_4bd217f5",
+    "original_title": "Der Tanzmeister führt",
+    "museum": "Schloss Museum",
+    "start": "2027-01-10T11:00",
+    "locked": true,
+    "updated_at": "2026-12-18T10:25:28.975Z",
+    "custom_price": "10,50 €"
+  },
+  {
+    "event_id": "schloss-museum_2027-01-10_15-00_immer-wieder-sonntags-fuehrungen-durch-die-herzoglichen-raeume_4f8df756",
+    "original_title": "Immer wieder sonntags: Führungen durch die herzoglichen Räume",
+    "museum": "Schloss Museum",
+    "start": "2027-01-10T15:00",
+    "locked": true,
+    "updated_at": "2026-12-18T10:25:28.975Z",
+    "custom_price": "8,50 €"
   }
 ]
